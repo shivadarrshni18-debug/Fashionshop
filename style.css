@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", serif;
+}
+
+/* Title */
+h1 {
+    background-color: #8a00e8;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+    height: 16px;
+    line-height: 16px;
+}
+
+/* Products */
+.items {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100px;
+    background-color: white;
+}
+
+.item {
+    text-align: center;
+    width: 30%;
+}
+
+.item img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.item p {
+    font-size: 9px;
+    color: black;
+    line-height: 11px;
+}
+.items:hover{
+    color:antiquewhite;
+}
+
+/* Banner section */
+.banner {
+    background-color: #d3d3d3;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.banner img {
+    width: 77%;
+    max-width: 550px;
+    display: inline-block;
+}
+
+
+/* Sales Section */
+.sales {
+    background-color: #d3d3d3;
+    padding: 18px 33px 35px;
+}
+
+
+.sales h2 {
+    text-align: center;
+    color: black;
+    margin-bottom: 22px;
+    font-size: 27px;
+}
+
+
+/* Sales Table */
+.sales-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    color: black;
+    font-size: 18px;
+}
+
+
+.sales-table th,
+.sales-table td {
+    border: 1px solid #333;
+    padding: 10px;
+}
+
+
+.sales-table th {
+    background-color: #8000e8;
+    color: black;
+    font-weight: bold;
+}
+
+
+.sales-table td {
+    background-color: #d3d3d3;
+}
+
+
+.sales-table del {
+    color: black;
+}
+
+
+/* Main Content */
+.content {
+    padding: 25px 20px;
+    color: #777;
+    font-size: 17px;
+    line-height: 1.25;
+}
+
+
+.content h2 {
+    color: #888;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+
+.content h4 {
+    color: #777;
+    font-size: 17px;
+    margin-top: 18px;
+    margin-bottom: 0;
+}
+
+
+.content p {
+    margin-bottom: 18px;
+}
+
+
+.content ul {
+    margin-left: 45px;
+    margin-bottom: 5px;
+}
+
+
+/* Footer */
+footer {
+    height: 95px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+footer p {
+    font-size: 20px;
+    font-weight: bold;
+}
